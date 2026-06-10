@@ -1,0 +1,75 @@
+# ─── SECRETS — never commit ───────────────────────────────────
+kaggle.json
+*.key
+*.pem
+*.env
+.env
+.env.*
+
+# ─── Claude / editor local config ─────────────────────────────
+**/.claude/settings.local.json
+.vscode/
+.idea/
+
+# ─── Python env / caches ──────────────────────────────────────
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ─── Node ─────────────────────────────────────────────────────
+node_modules/
+
+# ─── Trained model weights (host on Releases / Drive) ─────────
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# ─── Datasets & raw images (download separately) ──────────────
+MURA-v1.1/
+ELBOW_YOLO/
+ELBOW_YOLO_SPLIT/
+dataset/
+datasets/
+*.dcm
+
+# ─── Large archives & media ───────────────────────────────────
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.exe
+*.winmd
+*.dll
+*.crdownload
+*.mp4
+*.avi
+*.mov
+*.pptx
+
+# ─── Kaggle notebook editor dumps / scratch ───────────────────
+**/Kaggle Notebook Editor*
+**/*_files/
+**/Codex Installer*
+yolo_GARLAND/TNNT/
+*.log
+
+# ─── Pipeline output folders (regenerable) ────────────────────
+outputv8*/
+ouputv8*/
+**/runs/
+**/wandb/
+
+# ─── OS junk ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+~$*

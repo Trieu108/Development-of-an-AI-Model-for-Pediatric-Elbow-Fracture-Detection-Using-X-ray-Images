@@ -1,0 +1,203 @@
+image,det_conf,grade,label,confidence,reliable,is_lateral,severity_score,displacement,angulation_deg,ahl_ratio,posterior_continuity,capitellum_confidence
+train_1002.jpg,0.7734,2,Gartland II (lệch một phần),medium,True,True,0.2648,0.0875,9.1818,0.0,0.9126,0.0
+train_1007.jpg,0.6992,2,Gartland II (lệch một phần),borderline,True,True,0.3748,0.0728,45.0,0.0,0.8113,0.0
+train_1012.jpg,0.7402,3,Gartland III (lệch hoàn toàn),medium,True,True,0.7178,0.3681,9.4246,0.0,0.2828,0.0
+train_1017.jpg,0.6659,2,Gartland II (lệch một phần),borderline,True,True,0.3306,0.047,30.7692,0.0,0.8131,0.0
+train_1038.jpg,0.758,2,Gartland II (lệch một phần),medium,True,True,0.3824,0.1537,9.5123,0.0,0.9747,0.0
+train_1040.jpg,0.7977,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.4446,24.4556,0.0,0.9445,0.0
+train_1046.jpg,0.7157,2,Gartland II (lệch một phần),medium,True,True,0.3378,0.0919,14.424,0.0,0.8223,0.0
+train_1047.jpg,0.7396,1,Gartland I  (không/ít lệch),low,False,True,0.0,0.0,0.0,0.0,0.9346,0.0
+train_1058.jpg,0.7373,2,Gartland II (lệch một phần),borderline,True,True,0.5161,0.1813,5.9828,-0.8705,0.7957,1.0
+train_1064.jpg,0.6047,2,Gartland II (lệch một phần),medium,True,True,0.3962,0.1042,17.397,0.0,0.819,0.0
+train_107.jpg,0.7096,2,Gartland II (lệch một phần),medium,True,True,0.4192,0.2426,0.2682,0.0,0.7707,0.0
+train_1077.jpg,0.5222,1,Gartland I  (không/ít lệch),medium,True,True,0.1162,0.0593,1.1718,0.0,0.8476,0.0
+train_108.jpg,0.4799,2,Gartland II (lệch một phần),medium,True,True,0.5789,0.1919,22.6238,0.0,0.5,0.0
+train_1081.jpg,0.7864,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.5004,35.6678,0.0,0.7652,0.0
+train_1090.jpg,0.7072,2,Gartland II (lệch một phần),medium,True,True,0.3189,0.186,0.0,0.0,0.7253,0.0
+train_1101.jpg,0.6922,2,Gartland II (lệch một phần),borderline,True,True,0.617,0.2588,11.6331,-0.1861,0.9614,1.0
+train_1111.jpg,0.6844,2,Gartland II (lệch một phần),medium,True,True,0.7576,0.3369,14.4047,0.0,0.5488,0.0
+train_1112.jpg,0.6821,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.4225,37.032,0.0,0.9178,0.0
+train_1120.jpg,0.7804,2,Gartland II (lệch một phần),medium,True,True,0.4566,0.1205,21.2795,0.0,0.6927,0.0
+train_1128.jpg,0.7025,2,Gartland II (lệch một phần),medium,True,True,0.5446,0.1719,45.0,0.0,0.8355,0.0
+train_1138.jpg,0.7483,2,Gartland II (lệch một phần),medium,True,True,0.3976,0.0861,41.8966,0.0,0.9118,0.0
+train_1144.jpg,0.7739,3,Gartland III (lệch hoàn toàn),high,True,True,1.0,0.368,33.0905,-1.2613,0.7365,1.0
+train_1154.jpg,0.6979,2,Gartland II (lệch một phần),borderline,True,True,0.454,0.1626,2.0186,-1.1837,0.8879,1.0
+train_1158.jpg,0.7451,2,Gartland II (lệch một phần),medium,True,True,0.4375,0.1094,33.9457,0.0,0.9362,0.0
+train_1177.jpg,0.7665,3,Gartland III (lệch hoàn toàn),high,True,True,0.8488,0.3199,15.2339,-0.7329,0.8473,1.0
+train_1183.jpg,0.7699,2,Gartland II (lệch một phần),medium,True,True,0.299,0.1348,5.4277,0.0,0.9378,0.0
+train_1192.jpg,0.7554,3,Gartland III (lệch hoàn toàn),medium,True,True,0.5819,0.1374,15.7132,-1.3789,0.9734,1.0
+train_1200.jpg,0.4848,2,Gartland II (lệch một phần),medium,True,True,0.581,0.1931,25.3995,0.0,0.9548,0.0
+train_121.jpg,0.7166,2,Gartland II (lệch một phần),medium,True,True,0.4783,0.1332,29.1266,0.0,0.8964,0.0
+train_1213.jpg,0.7734,2,Gartland II (lệch một phần),medium,True,True,0.3526,0.082,16.9676,0.0,0.9216,0.0
+train_1216.jpg,0.2984,1,Gartland I  (không/ít lệch),medium,True,True,0.0583,0.018,2.1979,0.0,0.9599,0.0
+train_1217.jpg,0.7512,3,Gartland III (lệch hoàn toàn),medium,True,True,0.5835,0.107,43.0877,-1.201,0.9612,1.0
+train_1225.jpg,0.7713,3,Gartland III (lệch hoàn toàn),medium,True,True,0.896,0.4188,42.5235,-0.3067,0.9793,1.0
+train_1226.jpg,0.7727,2,Gartland II (lệch một phần),medium,True,True,0.6129,0.2751,11.3043,0.0,0.9363,0.0
+train_1230.jpg,0.686,1,Gartland I  (không/ít lệch),medium,True,True,0.0414,0.0052,2.6024,0.0,0.9744,0.0
+train_1236.jpg,0.7469,2,Gartland II (lệch một phần),medium,True,True,0.1758,0.0819,2.8314,0.0,0.9585,0.0
+train_1239.jpg,0.6432,2,Gartland II (lệch một phần),medium,True,True,0.5666,0.1847,27.9921,0.0,0.9502,0.0
+train_1243.jpg,0.7451,1,Gartland I  (không/ít lệch),medium,True,True,0.1319,0.0304,6.3881,0.0,0.9534,0.0
+train_1245.jpg,0.592,2,Gartland II (lệch một phần),borderline,True,True,0.3103,0.0352,29.9974,0.0,0.8459,0.0
+train_126.jpg,0.7484,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.5125,23.2741,0.0,0.9354,0.0
+train_1260.jpg,0.6315,2,Gartland II (lệch một phần),medium,True,True,0.549,0.1744,38.558,0.0,0.7892,0.0
+train_1285.jpg,0.6519,2,Gartland II (lệch một phần),medium,True,True,0.2512,0.1381,1.1575,0.0,0.8874,0.0
+train_1288.jpg,0.6273,2,Gartland II (lệch một phần),medium,True,True,0.5598,0.1807,45.0,0.0,0.973,0.0
+train_1297.jpg,0.7773,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.3547,45.0,0.0,0.5,0.0
+train_13.jpg,0.6899,2,Gartland II (lệch một phần),borderline,True,True,0.3408,0.053,35.4557,0.0,0.7211,0.0
+train_1313.jpg,0.2862,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.3989,23.6256,0.0,0.976,0.0
+train_1328.jpg,0.699,2,Gartland II (lệch một phần),medium,True,True,0.5373,0.1676,21.0644,0.0,0.9718,0.0
+train_1346.jpg,0.6821,3,Gartland III (lệch hoàn toàn),medium,True,True,0.8436,0.3454,42.4885,-0.01,0.9259,1.0
+train_1352.jpg,0.5936,3,Gartland III (lệch hoàn toàn),medium,True,True,0.7995,0.3206,36.7535,0.0,0.7182,0.0
+train_1358.jpg,0.4544,2,Gartland II (lệch một phần),borderline,True,True,0.4562,0.1203,24.432,0.0908,0.9734,1.0
+train_1361.jpg,0.786,2,Gartland II (lệch một phần),medium,True,True,0.4349,0.2156,5.2208,0.0,0.8707,0.0
+train_137.jpg,0.4741,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.4174,27.6099,0.0,0.5566,0.0
+train_1381.jpg,0.7342,2,Gartland II (lệch một phần),medium,True,True,0.6,0.4889,0.0,0.0,0.5,0.0
+train_1389.jpg,0.7762,1,Gartland I  (không/ít lệch),low,True,True,0.1474,0.0103,10.3712,0.0,0.9826,0.0
+train_1392.jpg,0.5245,3,Gartland III (lệch hoàn toàn),medium,True,True,0.7903,0.4384,15.223,0.0,0.8574,0.0
+train_1399.jpg,0.8097,2,Gartland II (lệch một phần),borderline,True,True,0.5183,0.3023,0.0,0.0,0.8206,0.0
+train_1401.jpg,0.7184,2,Gartland II (lệch một phần),medium,True,True,0.3439,0.0601,19.2742,0.0,0.6938,0.0
+train_1415.jpg,0.6834,3,Gartland III (lệch hoàn toàn),medium,True,True,0.8018,0.4729,16.1437,0.0,0.9762,0.0
+train_1422.jpg,0.7362,2,Gartland II (lệch một phần),borderline,True,True,0.2714,0.0125,23.8099,0.0,0.8456,0.0
+train_1428.jpg,0.7721,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.4659,45.0,0.0,0.5,0.0
+train_1431.jpg,0.7345,2,Gartland II (lệch một phần),low,True,True,0.2313,0.0746,8.2643,0.0,0.7433,0.0
+train_1434.jpg,0.7184,2,Gartland II (lệch một phần),borderline,True,True,0.6,0.5219,0.0,0.0,0.7661,0.0
+train_1436.jpg,0.594,2,Gartland II (lệch một phần),medium,True,True,0.5522,0.1763,29.6907,0.0,0.8503,0.0
+train_1439.jpg,0.7296,2,Gartland II (lệch một phần),medium,True,True,0.3326,0.1722,2.9895,0.0,0.9641,0.0
+train_144.jpg,0.7075,2,Gartland II (lệch một phần),borderline,True,True,0.479,0.1873,0.6305,-1.5118,0.9378,1.0
+train_1460.jpg,0.3531,2,Gartland II (lệch một phần),medium,True,True,0.4475,0.2496,1.5734,0.0,0.6462,0.0
+train_1486.jpg,0.7974,2,Gartland II (lệch một phần),medium,True,True,0.3555,0.0897,13.5568,-0.2154,0.5,1.0
+train_149.jpg,0.5108,2,Gartland II (lệch một phần),medium,True,True,0.5971,0.3483,0.0,0.0,0.5538,0.0
+train_1490.jpg,0.7388,2,Gartland II (lệch một phần),medium,True,True,0.2279,0.0895,5.9495,0.0,0.9348,0.0
+train_1496.jpg,0.5859,2,Gartland II (lệch một phần),borderline,True,True,0.5483,0.1775,7.5227,-1.3392,0.7906,1.0
+train_1500.jpg,0.5587,2,Gartland II (lệch một phần),medium,True,True,0.6275,0.2221,19.7337,0.0,0.5,0.0
+train_1529.jpg,0.6391,2,Gartland II (lệch một phần),low,True,True,0.2696,0.0619,13.0828,0.0,0.9341,0.0
+train_153.jpg,0.7633,3,Gartland III (lệch hoàn toàn),high,True,True,0.9973,0.4646,45.0,-0.982,0.7963,1.0
+train_1537.jpg,0.7526,2,Gartland II (lệch một phần),medium,True,True,0.5148,0.2263,10.1493,0.0,0.5,0.0
+train_1543.jpg,0.5918,2,Gartland II (lệch một phần),low,True,True,0.2848,0.079,11.9515,0.0,0.9006,0.0
+train_1552.jpg,0.6805,1,Gartland I  (không/ít lệch),medium,True,True,0.0868,0.0399,1.4758,0.0,0.9548,0.0
+train_1556.jpg,0.6902,2,Gartland II (lệch một phần),medium,True,True,0.5911,0.199,26.409,0.0,0.7582,0.0
+train_1562.jpg,0.5971,1,Gartland I  (không/ít lệch),low,True,True,0.1117,0.0017,8.7003,0.0,0.9532,0.0
+train_1563.jpg,0.7615,2,Gartland II (lệch một phần),medium,True,True,0.4174,0.0976,32.3968,0.0,0.5483,0.0
+train_1579.jpg,0.6514,2,Gartland II (lệch một phần),medium,True,True,0.5027,0.1474,23.1759,0.0,0.9784,0.0
+train_1581.jpg,0.7874,2,Gartland II (lệch một phần),borderline,True,True,0.3303,0.0468,20.5398,0.0,0.8414,0.0
+train_159.jpg,0.4971,2,Gartland II (lệch một phần),medium,True,True,0.5321,0.1646,29.655,0.0,0.9575,0.0
+train_1606.jpg,0.7301,3,Gartland III (lệch hoàn toàn),medium,True,True,0.7049,0.2654,45.0,0.0,0.5,0.0
+train_1609.jpg,0.7465,1,Gartland I  (không/ít lệch),low,True,True,0.168,0.0608,5.1,0.0,0.6801,0.0
+train_1643.jpg,0.7841,2,Gartland II (lệch một phần),medium,True,True,0.3087,0.1801,0.0,0.0,0.5,0.0
+train_1649.jpg,0.6234,1,Gartland I  (không/ít lệch),low,False,True,0.0,0.0,0.0,0.0,0.9121,0.0
+train_1654.jpg,0.7478,3,Gartland III (lệch hoàn toàn),medium,True,True,0.8406,0.4724,9.4156,-0.8192,0.7739,1.0
+train_1656.jpg,0.7697,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.4451,45.0,0.0,0.5,0.0
+train_1660.jpg,0.7688,2,Gartland II (lệch một phần),medium,True,True,0.347,0.1429,8.1613,0.0,0.9802,0.0
+train_1662.jpg,0.6967,3,Gartland III (lệch hoàn toàn),medium,True,True,0.7475,0.2902,41.881,0.0,0.877,0.0
+train_1675.jpg,0.761,2,Gartland II (lệch một phần),borderline,True,True,0.4904,0.1171,30.8679,-0.2641,0.9791,1.0
+train_1676.jpg,0.7143,2,Gartland II (lệch một phần),medium,True,True,0.1714,0.0921,1.0814,0.0,0.9401,0.0
+train_1679.jpg,0.7565,2,Gartland II (lệch một phần),medium,True,True,0.4562,0.1203,45.0,0.0,0.9082,0.0
+train_1689.jpg,0.7926,1,Gartland I  (không/ít lệch),low,True,True,0.123,0.0411,4.1992,0.0,0.5904,0.0
+train_1694.jpg,0.7168,2,Gartland II (lệch một phần),medium,True,True,0.3274,0.1781,1.7609,0.0,0.7068,0.0
+train_1705.jpg,0.7716,2,Gartland II (lệch một phần),medium,True,True,0.4267,0.2489,0.0,0.0,0.9181,0.0
+train_1716.jpg,0.7653,2,Gartland II (lệch một phần),medium,True,True,0.2507,0.1277,2.5398,0.0,0.8418,0.0
+train_1721.jpg,0.7111,2,Gartland II (lệch một phần),medium,True,True,0.6217,0.2168,24.0643,0.0,0.5,0.0
+train_1723.jpg,0.7479,1,Gartland I  (không/ít lệch),medium,True,True,0.0551,0.0229,1.2614,0.0,0.8298,0.0
+train_1731.jpg,0.7306,1,Gartland I  (không/ít lệch),low,True,True,0.1709,0.0065,12.7798,0.0,0.9692,0.0
+train_1739.jpg,0.6739,2,Gartland II (lệch một phần),medium,True,True,0.4339,0.1024,8.6729,-1.2779,0.9251,1.0
+train_174.jpg,0.6791,1,Gartland I  (không/ít lệch),low,False,True,0.0,0.0,0.0,0.0,0.9316,0.0
+train_175.jpg,0.7773,2,Gartland II (lệch một phần),borderline,True,True,0.3324,0.0481,24.3364,0.0,0.9586,0.0
+train_1757.jpg,0.7236,2,Gartland II (lệch một phần),borderline,True,True,0.3418,0.0535,22.146,0.0,0.9508,0.0
+train_1772.jpg,0.7133,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.7474,45.0,0.0974,0.9888,1.0
+train_178.jpg,0.7714,2,Gartland II (lệch một phần),borderline,True,True,0.338,0.0804,4.0133,-1.4933,0.9833,1.0
+train_1800.jpg,0.6794,2,Gartland II (lệch một phần),borderline,True,True,0.4966,0.1661,4.9529,-1.813,0.7475,1.0
+train_1804.jpg,0.7266,2,Gartland II (lệch một phần),medium,True,True,0.1975,0.1152,0.0,0.0,0.5,0.0
+train_1816.jpg,0.763,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.3858,24.533,0.0,0.9177,0.0
+train_1829.jpg,0.6492,2,Gartland II (lệch một phần),medium,True,True,0.4573,0.1774,12.2481,0.0,0.913,0.0
+train_1838.jpg,0.7513,2,Gartland II (lệch một phần),medium,True,True,0.2778,0.162,0.0,0.0,0.9655,0.0
+train_1871.jpg,0.6938,2,Gartland II (lệch một phần),medium,True,True,0.2624,0.1012,7.118,0.0,0.978,0.0
+train_189.jpg,0,no_fracture,—,—,False,,0,0,0,0,0,0.0
+train_1898.jpg,0.6803,2,Gartland II (lệch một phần),medium,True,True,0.4974,0.1824,14.7721,0.0,0.9868,0.0
+train_19.jpg,0.7422,2,Gartland II (lệch một phần),low,False,True,0.0,0.0,0.0,0.0,0.6437,0.0
+train_1901.jpg,0.6604,2,Gartland II (lệch một phần),medium,True,True,0.5805,0.2333,14.4519,0.0,0.8799,0.0
+train_1939.jpg,0.6652,3,Gartland III (lệch hoàn toàn),medium,True,True,0.7127,0.1824,37.6876,-1.1086,0.9629,1.0
+train_1952.jpg,0.657,3,Gartland III (lệch hoàn toàn),medium,True,True,0.7282,0.2789,35.4818,0.0,0.977,0.0
+train_1954.jpg,0.733,3,Gartland III (lệch hoàn toàn),medium,True,True,0.7549,0.2945,45.0,0.0,0.7678,0.0
+train_1966.jpg,0.7804,1,Gartland I  (không/ít lệch),low,True,True,0.1511,0.0233,8.8987,0.0,0.99,0.0
+train_1972.jpg,0.6882,2,Gartland II (lệch một phần),medium,True,True,0.5806,0.1928,45.0,0.0,0.987,0.0
+train_1994.jpg,0.7554,2,Gartland II (lệch một phần),medium,True,True,0.3341,0.0491,45.0,0.0,0.6745,0.0
+train_1997.jpg,0.6896,2,Gartland II (lệch một phần),borderline,True,True,0.28,0.0284,18.5034,0.0,0.7564,0.0
+train_2001.jpg,0.764,2,Gartland II (lệch một phần),borderline,True,True,0.6325,0.3231,6.2913,0.0,0.9438,0.0
+train_203.jpg,0.7461,2,Gartland II (lệch một phần),medium,True,True,0.7549,0.5308,12.3897,0.0,0.9693,0.0
+train_277.jpg,0.7981,2,Gartland II (lệch một phần),borderline,True,True,0.607,0.3708,0.5625,0.0,0.9871,0.0
+train_28.jpg,0.712,2,Gartland II (lệch một phần),borderline,True,True,0.3312,0.0473,38.2847,0.0,0.9356,0.0
+train_280.jpg,0.5854,3,Gartland III (lệch hoàn toàn),high,True,True,0.9942,0.5448,20.017,-0.9616,0.968,1.0
+train_282.jpg,0.7686,2,Gartland II (lệch một phần),borderline,True,True,0.6,0.7805,0.0,0.0,0.9801,0.0
+train_288.jpg,0.6909,2,Gartland II (lệch một phần),borderline,True,True,0.6,0.5506,0.0,0.2615,0.5,1.0
+train_292.jpg,0.7709,2,Gartland II (lệch một phần),borderline,True,True,0.3097,0.0348,25.4492,0.0,0.7532,0.0
+train_315.jpg,0.6919,1,Gartland I  (không/ít lệch),medium,True,True,0.1885,0.0537,7.715,0.0,0.7817,0.0
+train_331.jpg,0.8077,3,Gartland III (lệch hoàn toàn),medium,True,True,0.8253,0.3277,19.7683,-0.1092,0.4485,1.0
+train_346.jpg,0.7756,3,Gartland III (lệch hoàn toàn),medium,True,True,0.7873,0.3134,21.1539,0.0,0.9249,0.0
+train_372.jpg,0.7535,2,Gartland II (lệch một phần),borderline,True,True,0.5019,0.2675,3.4618,0.0,0.9201,0.0
+train_387.jpg,0.7622,3,Gartland III (lệch hoàn toàn),medium,True,True,0.8851,0.334,19.3507,-0.4702,0.9246,1.0
+train_39.jpg,0.5575,2,Gartland II (lệch một phần),borderline,True,True,0.6,0.4152,0.0,0.0,0.9379,0.0
+train_401.jpg,0.7508,2,Gartland II (lệch một phần),medium,True,True,0.3221,0.1648,3.1663,0.0,0.9149,0.0
+train_403.jpg,0.5449,2,Gartland II (lệch một phần),borderline,True,True,0.2726,0.0132,21.579,0.0,0.8793,0.0
+train_408.jpg,0.7543,2,Gartland II (lệch một phần),medium,True,True,0.4088,0.0926,45.0,0.0,0.7811,0.0
+train_41.jpg,0.612,3,Gartland III (lệch hoàn toàn),medium,True,True,0.703,0.2642,34.1186,0.0,0.9718,0.0
+train_414.jpg,0.784,3,Gartland III (lệch hoàn toàn),medium,True,True,0.8005,0.3211,39.0218,0.0,0.8103,0.0
+train_419.jpg,0.7633,2,Gartland II (lệch một phần),medium,True,True,0.5877,0.197,26.6963,0.0,0.5,0.0
+train_420.jpg,0.7514,1,Gartland I  (không/ít lệch),low,True,True,0.1952,0.0437,9.6293,0.0,0.7549,0.0
+train_433.jpg,0.781,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.4394,25.2999,0.0,0.9658,0.0
+train_438.jpg,0.7516,2,Gartland II (lệch một phần),medium,True,True,0.3246,0.1019,11.9987,0.0,0.9332,0.0
+train_445.jpg,0.7237,2,Gartland II (lệch một phần),borderline,True,True,0.5471,0.2646,7.4789,0.0,0.9867,0.0
+train_461.jpg,0.7444,2,Gartland II (lệch một phần),medium,True,True,0.2092,0.0937,3.8791,0.0,0.7784,0.0
+train_466.jpg,0.7338,2,Gartland II (lệch một phần),borderline,True,True,0.3177,0.0395,45.0,0.0,0.8422,0.0
+train_472.jpg,0.7741,3,Gartland III (lệch hoàn toàn),medium,True,True,0.7252,0.2772,20.6855,0.0,0.9659,0.0
+train_481.jpg,0.6037,2,Gartland II (lệch một phần),medium,True,True,0.3425,0.0824,16.1007,0.0,0.5679,0.0
+train_49.jpg,0.4345,2,Gartland II (lệch một phần),medium,True,True,0.5225,0.299,0.7887,0.0,0.6611,0.0
+train_494.jpg,0.724,1,Gartland I  (không/ít lệch),low,True,True,0.1008,0.0477,1.5221,0.0,0.5143,0.0
+train_522.jpg,0.7076,1,Gartland I  (không/ít lệch),low,False,True,0.0,0.0,0.0,0.0,0.7631,0.0
+train_536.jpg,0.654,1,Gartland I  (không/ít lệch),medium,True,True,0.3111,0.0703,7.4285,-0.6514,0.9281,1.0
+train_546.jpg,0.7894,2,Gartland II (lệch một phần),medium,True,True,0.3606,0.0645,37.0193,0.0,0.5022,0.0
+train_547.jpg,0.6562,2,Gartland II (lệch một phần),medium,True,True,0.4242,0.1985,6.7191,0.0,0.949,0.0
+train_549.jpg,0.6959,2,Gartland II (lệch một phần),borderline,True,True,0.6988,0.4568,7.9026,0.0,0.9414,0.0
+train_555.jpg,0.7888,3,Gartland III (lệch hoàn toàn),medium,True,True,0.6822,0.2113,15.9891,-0.8008,0.8382,1.0
+train_563.jpg,0.7316,2,Gartland II (lệch một phần),borderline,True,True,0.3594,0.0638,45.0,0.0,0.8216,0.0
+train_569.jpg,0.791,2,Gartland II (lệch một phần),medium,True,True,0.2548,0.1409,1.0713,0.4745,0.8527,1.0
+train_572.jpg,0.5426,1,Gartland I  (không/ít lệch),low,True,True,0.017,0.0099,0.0,0.0,0.5,0.0
+train_577.jpg,0.7668,1,Gartland I  (không/ít lệch),medium,True,True,0.0171,0.0085,0.2027,0.0,0.9452,0.0
+train_59.jpg,0.6742,3,Gartland III (lệch hoàn toàn),medium,True,True,0.4377,0.0489,23.3851,-0.6918,0.9871,1.0
+train_596.jpg,0.3687,2,Gartland II (lệch một phần),medium,True,True,0.7786,0.4199,14.2901,0.0,0.9033,0.0
+train_60.jpg,0.7611,3,Gartland III (lệch hoàn toàn),medium,True,True,0.5381,0.0806,20.893,-1.3629,0.9727,1.0
+train_600.jpg,0.7584,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.581,45.0,0.0,0.7819,0.0
+train_604.jpg,0.6359,3,Gartland III (lệch hoàn toàn),medium,True,True,0.7424,0.2872,45.0,0.0,0.9478,0.0
+train_608.jpg,0.714,2,Gartland II (lệch một phần),low,False,True,0.0,0.0,0.0,0.0,0.5,0.0
+train_631.jpg,0.6819,2,Gartland II (lệch một phần),borderline,True,True,0.4905,0.184,2.0068,-1.5844,0.9201,1.0
+train_638.jpg,0.7646,1,Gartland I  (không/ít lệch),medium,True,True,0.0472,0.0249,0.3709,0.0,0.8985,0.0
+train_658.jpg,0.7665,2,Gartland II (lệch một phần),medium,True,True,0.2535,0.1051,5.8626,0.0,0.9868,0.0
+train_661.jpg,0.7457,2,Gartland II (lệch một phần),medium,True,True,0.4145,0.2185,3.1929,0.0,0.8887,0.0
+train_663.jpg,0.7588,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.4394,21.9616,0.0,0.5,0.0
+train_676.jpg,0.603,2,Gartland II (lệch một phần),medium,True,True,0.7197,0.3683,9.5751,0.0,0.9846,0.0
+train_723.jpg,0.7054,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.3927,24.7491,0.0,0.8691,0.0
+train_730.jpg,0.6585,3,Gartland III (lệch hoàn toàn),medium,True,True,0.8919,0.3215,21.2634,-0.6052,0.8458,1.0
+train_76.jpg,0.6626,3,Gartland III (lệch hoàn toàn),medium,True,True,0.7006,0.2629,20.4592,0.0,0.9892,0.0
+train_763.jpg,0.7045,2,Gartland II (lệch một phần),borderline,True,True,0.6966,0.4001,7.7304,0.0,0.7919,0.0
+train_792.jpg,0.4005,2,Gartland II (lệch một phần),medium,True,True,0.557,0.1791,22.5663,0.0,0.8149,0.0
+train_793.jpg,0.7724,2,Gartland II (lệch một phần),low,True,True,0.2346,0.0455,12.5294,0.0,0.9221,0.0
+train_797.jpg,0.7313,1,Gartland I  (không/ít lệch),medium,True,True,0.0961,0.0302,3.5523,0.0,0.7965,0.0
+train_800.jpg,0.6635,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.4103,45.0,0.0,0.5,0.0
+train_82.jpg,0.6724,3,Gartland III (lệch hoàn toàn),medium,True,True,0.85,0.5555,45.0,0.0,0.5,0.0
+train_832.jpg,0.8152,1,Gartland I  (không/ít lệch),low,True,True,0.1768,0.0285,4.4011,-0.4862,0.5298,1.0
+train_847.jpg,0.6412,1,Gartland I  (không/ít lệch),low,False,True,0.0,0.0,0.0,0.0,0.8969,0.0
+train_852.jpg,0.7313,2,Gartland II (lệch một phần),medium,True,True,0.5824,0.1939,45.0,0.0,0.5,0.0
+train_855.jpg,0.7381,1,Gartland I  (không/ít lệch),medium,True,True,0.1508,0.005,11.3712,0.2591,0.9853,1.0
+train_868.jpg,0.683,3,Gartland III (lệch hoàn toàn),medium,True,True,0.8209,0.4392,5.6691,-1.146,0.9036,1.0
+train_877.jpg,0.6181,2,Gartland II (lệch một phần),medium,True,True,0.6145,0.2391,16.3655,0.0,0.8877,0.0
+train_909.jpg,0.6846,2,Gartland II (lệch một phần),borderline,True,True,0.5135,0.2816,2.4531,0.0,0.9047,0.0
+train_921.jpg,0.7706,2,Gartland II (lệch một phần),borderline,True,True,0.2896,0.0231,37.5946,0.0,0.7914,0.0
+train_926.jpg,0.7201,1,Gartland I  (không/ít lệch),high,True,True,0.1076,0.0336,4.0094,0.1528,0.8907,1.0
+train_929.jpg,0.5178,2,Gartland II (lệch một phần),medium,True,True,0.2129,0.0034,16.5595,0.0,0.5641,0.0
+train_932.jpg,0.7259,2,Gartland II (lệch một phần),medium,True,True,0.4808,0.2207,8.1978,0.0,0.5,0.0
+train_938.jpg,0.7509,1,Gartland I  (không/ít lệch),medium,True,True,0.0434,0.0168,1.1716,0.0,0.8492,0.0
+train_946.jpg,0.7629,2,Gartland II (lệch một phần),medium,True,True,0.4456,0.119,19.327,0.0,0.7259,0.0
+train_960.jpg,0.5602,3,Gartland III (lệch hoàn toàn),medium,True,True,0.8268,0.3365,33.4515,0.0,0.9778,0.0
+train_977.jpg,0.7687,2,Gartland II (lệch một phần),medium,True,True,0.2992,0.1399,4.759,0.0,0.8752,0.0
+train_980.jpg,0.659,2,Gartland II (lệch một phần),medium,True,True,0.3475,0.1668,4.9286,0.3466,0.9543,1.0
+train_989.jpg,0.7758,3,Gartland III (lệch hoàn toàn),medium,True,True,0.6812,0.2515,45.0,0.0,0.5,0.0
+train_99.jpg,0,no_fracture,—,—,False,,0,0,0,0,0,0.0
